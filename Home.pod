@@ -7,12 +7,19 @@
     <style>
         body {
             background: rgb(207, 207, 207);
-        } 
+        }
+        .follow-me {
+            float: right;
+            margin-right: 70px;
+        }
+        .earthquake-title {
+            text-decoration: underline;
+            }
         #dyatlov-pass {
             float: left;
         }
-        #zanetti-mystery {
-            margin-left: 71px;
+        .zanetti-mystery {
+        text-align: center;
         }
         .ghost-train {
             margin: 20px;
@@ -54,6 +61,12 @@
             border: ridge 5px gray;
             margin: 60px;
         }
+         #instagram {
+            background: rgb(255, 255, 255);
+            border: ridge 5px gray;
+            margin-left: 60px;
+            float: left;
+        }
         .japan {
             margin: 10px;
         }
@@ -66,14 +79,52 @@
     
     <h1 id="WebPage">My  Articles</h1>
     <p id="warning"><em>This webpage might have disturbing  content.</em></p>
+    
         <div class="japan-article">
-        <p> <em>Published on April 24.2020</em> </p>
-             <h1 id="zanetti-mystery" class="mystery"> Mystery of the Week</h1>  
+            <h1 class="japan">The Disappearence of Lars Mittank</h1>
+            <p class="japan">
+               On July 8, 2014 a German man named Lars Mittank disappeared
+               in Varna, Bulgaria. He was on vacation with his friends in 
+               Bulgaria, and got involved in a fight with four other men.
+               His ear drum  was ruptured in the fight, and he was unabled
+               to fly back to Germany with his friends.<br><br>
+               He rented a room from a hostel in a poor area in Varna, 
+               Bulgaria. He was seen behaving oddly on the hostel's 
+               security cameras, only spending one night at the hostel.
+               He had called his mother to cancel all his credit cards 
+               and that four men were following him, threatening to kill
+               him. His mother then booked him a flight back to Germany                  for the following day.<br><br>
+               Lars Mittank was seen on airport security cameras entering
+               the airport with his luggagel. Later he was seen sprinting
+               out of the airport, without his luggage, jumping over a 
+               fence. Eyewitnesses told seeing him running into the nearby
+               forest, which was the last time he was seen. What do you 
+               think really happened to Lars Mittank?<br><br>
+               Video of Lars Mittank entering and running out of the 
+               airport:<br><a href="https://www.youtube.com/watch?v=VsqATIHqAqg">https://www.youtube.com/watch?v=VsqATIHqAqg </a>
+            </p>
+        </div>
+    
+    
+        <div class="japan-article">
+            <h1 class="japan">The 2011 Tohoku Earthquake and Tsunami</h1>
+            <h2 class="earthquake-title japan">Earthquake</h2>
+            <p class="japan"> 
+                On march 11, 2011 a magnitude 9.0 - 9.1 earthquake struck the northeast coast of Japan. The epicentre of the earthquake was 29 km deep and 130 km east from the city of sendai. The earthquake can be called the Tohoku Earthquake or the Great Sendai Earthquake. This powerful earthquakes occur in Japan once every 1000 years. Even skyscrapers over the height of 200 meters were waving and cracks were appearing in the roads.
+            </p>
+            <h2 class="earthquake-title japan">Tsunami</h2>
+            <p class="japan"> The earthquake wasn't the worst part, because it had created a megatsunami, that was heading towards the east coast of Japan. The </p>
+        </div>
+        
+        
+        <div class="japan-article">
+        <p class="japan"> <em>Published on April 24.2020</em> </p>
+             <h1 class="zanetti-mystery mystery"> Mystery of the Week</h1>  
              <h2 class="japan"> The Sodder Family Fire</h2>
              <p class="japan"> On Christmas Eve 1945, a tragedy struck the Sodder family. There house in Fayetteville West Virgina caught on fire.
                  They had ten children, which five of them went missing in 
-                 the fire. On the next day the missing children's bodies could not be found from rubble, not even their bones. The fire chief said that the temperatures of the fire were so high that they could burn even bones in to ashes. But a near by crematorium told, that despite the high temperatures the fire would still leave human bones intact.<br><br>When the fire started two of the families boys and their father went to get the ladders, but they were not there where they were supposed to be. Their neighbor tried to call the fire department, but the telephone wouldn't work. Later it was noticed that their lines were cut. Finally the fire department arrived, but it was already 7 a.m. December 25th. One of the families daughters found from the rubble a rubber object, which their father thought was a napalm bomb.<br><br>Months before the fire a man had came to the Sodder families house and pointed out to the families father, that the fuse box would cause some day a fire. The families father thought it was weird, because the electric company checked the joints a few days ago, and told that they were in great condition. Another man tried to sell life insurance, but when the families father refused, he got mad and said that their house would evaporate in to smoke. A few days before the fire the families oldest sons saw a man watching at the younger
-children arrive from school.<br><br> Some believe that the missing children were still alive after the fire. In 1968 the families mother got a envelope, that had a picture inside of a young man, that looked like one of her sons, who disappeared in the fire. This is not the only evidence that the missing children would have still been alive after the fire. A women claimed that she saw them in a car with four adults, that spoke Italian
+                 the fire. On the next day the missing children's bodies could not be found from rubble, not even their bones. The fire chief said that the tempetures of the fire were so high that they could burn even bones in to ashes. But a near by crematorium told, that despite the high tempetures the fire would still leave human bones intact.<br><br>When the fire started two of the families boys and their father went to get the ladders, but they were not there, where they were supposed to be. Their neighbor tried to call the fire department, but the telephone wouldn't work. Later it was noticted that their lines were cut. Finally the fire department arrived, but it was already 7 a.m. december 25th. One of the families daughters found from the rubble a rubber object, which their father thought it was a napalm bomb.<br><br>Months before the fire a man had came to the Sodder families house and pointed out to the families father, that the fuse box would cause some day a fire. The families father thought it was weird, because the electric company checked the joints a few days ago, and told that they were in great condition. Another man tried to sell life insurance, but when the families father refused, he got mad and said that their house would evaporate in to smoke. A few days before the fire the families oldest sons saw a man watching at the younger
+children arrive from school.<br><br> Some believe that the missing children were still alive after the fire. In 1968 the families mother got a envelope, that had a picture inside of a young man, that looked like one of her sons, who disappeared in the fire. This is not the only evidence that the missing children would still be alive after the fire. A women claimed that she saw them in a car with four adults, that spoke Italian
 and didn't let strangers talk to them. Nobody is sure what happened to the five missing Sodder children. Were they kidnapped or did they die in the fire?<br><br><em>Source: <a href="https://fi.wikipedia.org/wiki/Sodderin_lasten_katoaminen">Wikipedia</a> </em>
              </p>
         </div>
@@ -83,7 +134,7 @@ and didn't let strangers talk to them. Nobody is sure what happened to the five 
             <img id="dyatlov-pass" class="japan" src="https://upload.wikimedia.org/wikipedia/commons/7/71/Dyatlov_Pass_incident_02.jpg" width="225">
             <p class="japan">
                 On February 1, 1959, nine ski-hikers went to the Ural                     mountains, what is now Russia. The group set up a camp on                 the slope of Kholat 
-                Syakhl, that is now named Igor Dyatlov, the name of the                   groups leader. Something mysterious had happened to them, 
+                Syakhl, that is now named Igor Dyatlov, the name of the                   groups leader. Something mysterious had happenad to them, 
                 because they never returned.<br><br>Searchers were sent to
                 find the missing group. After many days of searching, on 
                 February 26, searchers found the ski-hiker's abandoned 
@@ -98,7 +149,7 @@ and didn't let strangers talk to them. Nobody is sure what happened to the five 
                 another was missing both eyes. One body had a fractured
                 skull and another had been vomiting blood.<br><br> There are many 
                 theories of this mystery. One of them is <a href="https://en.wikipedia.org/wiki/Infrasound"                       >infrasound</a>
-                , which is a real phenomenon, that can cause fear in humans. It's still unknown what happened that night to the nine ski-hikers.
+                , wich is a real phenomenon, that can cause fear in humans. It's still unknown what happened that night to the nine ski-hikers.
             </p>
         </div>
         
@@ -108,9 +159,9 @@ and didn't let strangers talk to them. Nobody is sure what happened to the five 
        
        <div class="ghost-train zanetti"> <h2 class="japan"> The Zanetti Ghost Train</h2>
            <p >
-               On July 14, 1911 a railway company "Zanetti" offered some Italians a free trial ride on their new train from Rome to Modena. It was a three-car train with  106 Italians on it. One afternoon it left from Rome. The passengers were enjoying the ride and watching at the beautiful landscapes. On the ride they would go through a recently built tunnel, that was one of the longest built at the time. But when the train went in to the tunnel, it never came out on the other side. Every square inch of the new tunnel was searched, but nothing was found. Somehow two passengers managed to escape the train to tell their story. They told that a thick white fog appeared in the tunnel swallowing the whole train. One of the survivors told that he heard a unclear humming sound and the other had sleeping problems after the incident. During the second world war the tunnel was bombed, closing it for ever.
+               On july 14, 1911 a railway company "Zanetti" offered some Italians a free trial ride on their new train from Rome to Modena. It was a three-car train with  106 Italians on it. One afternoon it left from Rome. The passengers were enjoying the ride and watching at the beautiful landscapes. On the ride they would go through a recently built tunnel, that was one of the longest built at the time. But when the train went in to the tunnel, it never came out on the other side. Every square inch of the new tunnel was searched, but nothing was found. Somehow two passengers managed to escape the train to tell their story. They told that a thick white fog apeared in the tunnel swallowing the whole train. One of the survivors told that he heard a unclear humming sound and the other had sleeping problems after the incident. During the second world war the tunnel was bombed, closing it for ever.
                
-               <br><br> No one could explain what happened to the Zanetti train, but in the 1840s in Mexico 104 Italians arrived in a hysterical condition at a local hospital. They claimed that they were coming from a train ride from Rome to Modena. But that's not the only sighting of the ghost train. During the medieval time period in Europe the monks wrote about a  large moving steel machine with three cars and passengers on it with black clothes on. The fastest transport of the time was by horse. Did the medieval monks really see a train or did they make the whole thing up.<br><br> Some theories suggest that all the world's railways make a connected web with it's own magnetic field and the trains serve as electric conductors between the Earths magnetic field and the artificial magnetic field. This conflict creates fractures in time, creating endless holes. These conflicts are called chronal holes. Before the Zanetti train left the station, there had been a earthquake under the tunnel. It's believed to have created a time anomaly in the entrance of the tunnel and the train was able to travel in time.
+               <br><br> No one could explain what happened to the Zanetti train, but in the 1840s in Mexico 104 Italians arrived in a hysterical condition at a local hospital. They claimed that they were coming from a train ride from Rome to Modena. But that's not the only sighting of the ghost train. During the medieval time period in europe the monks wrote about a  large moving steel machine with three cars and passengers on it with black clothes on. The fastest transport of the time was by horse. Did the medieval monks really see a train or did they make the whole thing up.<br><br> Some theories suggest that all the world's railways make a connected web with it's own magnetic field and the trains serve as electric conductors between the Earths magnetic field and the artificial magnetic field. This conflict creates fractures in time, creating endless holes. These conflicts are called chronal holes. Before the Zanetti train left the station, there had been a earthquake under the tunnel. It's believed to have created a time anomaly in the entrance of the tunnel and the train was able to travel in time.
                The story of Zanetti ghost train is just a urban legend, but there is still people looking for ghost trains.
                
            </p></div>
@@ -157,7 +208,7 @@ and didn't let strangers talk to them. Nobody is sure what happened to the five 
             has 108 <em>active </em>volcanoes.
         </p>
         
-<div class="picture"><img  src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Chureito_Pagoda_and_Mount_Fuji.jpg" width="400"></div>
+<div class="picture"><img  src="https://upload.wikimedia.org/wikipedia/commons/6/66/Chuurei-tou_Fujiyoshida_17025277650_c59733d6ba_o.jpg" width="400"></div>
        <p class="japan"><em>In the background sits Mount Fuji.</em></p>
        <h2 class="japan">10 Things to do in Japan</h2>
        
@@ -196,6 +247,13 @@ and didn't let strangers talk to them. Nobody is sure what happened to the five 
        </p>
        </div>
        
+       <div id="instagram">
+           <img class="japan" src="https://upload.wikimedia.org/wikipedia/commons/5/58/Instagram-Icon.png" width="80">
+           <div 
+           class="follow-me"> <h2> Follow me on Instagram:<br></h2> 
+           <h3> matias.shrader</h3>
+           </div>
+       </div>
 
     </body>
 </html>
